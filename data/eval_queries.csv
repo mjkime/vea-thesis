@@ -1,0 +1,121 @@
+﻿eq_id,domain,type,query_text,aqa_term,operation,npr_match,report_values,gt_unit,gt_status,in_main68,in_supplementary78
+EQ001,대기질,SS,2024년 서울 지역 PM2.5 연평균 농도는 얼마인가?,α(PM2.5),mean,exact,[17.7098121085595],µg/m³,computed,1,1
+EQ002,대기질,SS,2024년 부산 지역 PM10 월평균의 최댓값은?,α_max(α_month(PM10)),monthly_mean_max,exact,[55.583333333333336],µg/m³,computed,1,1
+EQ003,대기질,SS,2024년 전국 SO2 연평균 농도는?,α(SO2),mean,exact,[0.002511513887077846],ppm,computed,1,1
+EQ004,대기질,SS,2024년 대구 지역 NO2 농도의 표준편차는?,α_std(NO2),std,exact,[0.0054506727275098555],ppm,computed,1,1
+EQ005,대기질,SS,2024년 인천 지역 O3의 연평균과 월별 최고치를 함께 알려줘.,"α(O3), α_max(α_month(O3))",mean,exact,[0.03387125748502994],ppm,computed,1,1
+EQ006,대기질,SS,2024년 수도권(서울·인천·경기)의 PM2.5 평균은?,α(PM2.5; region∈수도권),mean,exact,[17.968076285240464],µg/m³,computed,1,1
+EQ007,대기질,SS,2024년 광주 지역 CO 연평균과 해당 지역 측정소 수는?,"α(CO), count(station)",mean,exact,[0.4232692307692308],ppm / 개소,computed,1,1
+EQ008,대기질,SS,작년에 서울 공기 중 벤젠 농도가 평균 얼마나 됐어?,α(Benzene),mean,exact,[0.2896296296296296],µg/m³,computed,1,1
+EQ009,대기질,SS,우리나라 비가 얼마나 산성인지 평균 pH로 말해줘.,α(pH),mean,exact,[5.914556857993854],pH,computed,1,1
+EQ010,대기질,SS,미세먼지 말고 초미세먼지 기준으로 대전 연평균이 궁금해.,α(PM2.5),mean,exact,[14.5],µg/m³,computed,1,1
+EQ011,대기질,CA,2024년 서울과 부산의 PM2.5 연평균을 비교하면?,"γ(α(PM2.5;서울), α(PM2.5;부산))",group_compare,exact,"[17.7098121085595, 14.033175355450236]",µg/m³,computed,1,1
+EQ012,대기질,CA,2024년 17개 시도 중 PM10 연평균이 가장 높은 지역은?,γ_rank(α(PM10) by 시도),sido_argmax,exact,[33.86172344689379],시도명 / µg/m³,computed,1,1
+EQ013,대기질,CA,2024년 NO2 연평균 기준 상위 5개 시도의 순위는?,γ_rank_top5(α(NO2)),sido_topk,approx,"[0.021755765199161423, 0.01695975855130785, 0.015572727272727271, 0.015186141304347825, 0.015168387096774195]",목록,computed,1,1
+EQ014,대기질,CA,2024년 여름(6~8월)과 겨울(1·2·12월)의 전국 O3 평균을 비교하면?,"γ(α(O3;여름), α(O3;겨울))",group_compare,exact,"[0.03775730688935282, 0.025555515463917527]",ppm,computed,1,1
+EQ015,대기질,CA,초미세먼지 기준으로 공기가 제일 깨끗한 시도는 어디야?,γ_rank_min(α(PM2.5)),sido_argmin,exact,[12.80503144654088],시도명,computed,1,1
+EQ016,대기질,CA,수도권이랑 비수도권 중 어디가 미세먼지가 더 심해?,"γ(α(PM10;수도권), α(PM10;비수도권))",group_compare,exact,"[33.247232472324725, 28.63495365992056]",µg/m³,computed,1,1
+EQ017,대기질,CA,봄철(3~5월)이 다른 계절보다 PM10이 평균 얼마나 높아?,"γ(α(PM10;3~5월), α(PM10;그 외))",maxmin_diff,exact,[16.28462181317724],µg/m³,computed,1,1
+EQ018,대기질,CA,납 농도가 제일 높은 시도와 제일 낮은 시도의 격차는?,γ(max−min)(α(Pb)),maxmin_diff,exact,[0.07162178571428572],µg/m³,computed,1,1
+EQ019,대기질,CA,월별 전국 PM2.5 평균이 가장 높았던 달과 낮았던 달의 차이는?,γ(max−min)(α_month(PM2.5)),maxmin_diff,exact,[12.69979945092389],µg/m³,computed,1,1
+EQ020,대기질,CA,벤젠 평균이 전국 평균보다 높은 시도는 몇 개인가?,count(γ(α(Benzene;sido) > α(Benzene;전국))),se_count,exact,[6.0],개,computed,1,1
+EQ021,대기질,SE,2024년 서울 PM2.5 연평균이 대기환경기준(연간)을 초과했는가?,"κ(α(PM2.5;서울), Θ_PM2.5연간)",se_eval,exact,[17.7098121085595],초과 여부,computed,1,1
+EQ022,대기질,SE,2024년 부산 PM10 연평균은 환경기준(연간)에 적합한가?,"κ(α(PM10;부산), Θ_PM10연간)",se_eval,exact,[26.708530805687204],적합 여부,computed,1,1
+EQ023,대기질,SE,2024년 NO2 연간 환경기준을 초과한 시도가 존재하는가?,"κ(α(NO2;sido), Θ) ∀sido",se_count,exact,[0.0],여부/명단,computed,1,1
+EQ024,대기질,SE,2024년 울산 SO2 연평균은 기준 대비 몇 % 수준인가?,"κ_ratio(α(SO2;울산), Θ)",se_ratio,approx,[16.33211678832117],%,computed,1,1
+EQ025,대기질,SE,2024년 시도별 PM2.5 연평균 중 기준 초과 시도의 수와 명단은?,"Σκ(α(PM2.5;sido), Θ)",se_count,exact,[8.0],개 / 목록,computed,1,1
+EQ026,대기질,SE,2024년 벤젠 연간 기준을 초과한 측정소가 있는 시도는?,"κ(α(Benzene;station), Θ) → group",se_count,exact,[0.0],목록,computed,1,1
+EQ027,대기질,SE,2024년 납(Pb) 연평균이 기준의 50%를 넘는 시도는?,"κ(α(Pb;sido), 0.5·Θ)",se_count,exact,[0.0],목록,computed,1,1
+EQ028,대기질,SE,대구 PM10 연평균은 연간 기준 대비 몇 % 수준인가?,"κ_ratio(α(PM10;대구), Θ)",se_ratio,approx,[55.29251700680272],%,computed,1,1
+EQ029,대기질,SE,산성비 판정 관례 기준(pH 5.6 미만)으로 2024년 강수 pH 관측 중 산성비 비율은?,κ_rate(pH < Θ=5.6),se_ratio,approx,[25.476190476190474],%,computed,1,1
+EQ030,대기질,SE,WHO 권고치와 국내 환경기준 각각에 대해 2024년 전국 PM2.5 연평균의 초과 배수를 비교하면?,"κ_ratio(α, Θ_WHO), κ_ratio(α, Θ_국내)",se_ratio,approx,[1.0754853740616102],배,computed,1,1
+EQ031,대기질,RA,2024년 전국 PM2.5 월평균의 월별 추세 기울기는?,τ_slope(α_month(PM2.5)),trend_slope,approx,[-0.7864664942460328],µg/m³/월,computed,1,1
+EQ032,대기질,RA,2024년 서울의 PM2.5와 PM10 월평균 간 상관계수는?,"τ_corr(PM2.5, PM10)",corr,approx,[0.8136356146830842],r,computed,1,1
+EQ033,대기질,RA,2024년 전국 O3 월평균과 NO2 월평균의 상관관계는?,"τ_corr(O3, NO2)",corr,approx,[-0.3848685091820451],r,computed,1,1
+EQ034,대기질,RA,2024년 월별 SO2 전국 평균의 추세는 감소 방향인가?,sign(τ_slope(SO2)),trend_slope,dir,[-6.900064567462854e-06],부호,computed,1,1
+EQ035,대기질,RA,2024년 강수 pH 월평균과 SO2 월평균 간 상관이 유의한가(p<0.05)?,"τ_corr(pH, SO2) + p",corr,exact,[-0.4168653616304718],"r, p",computed,1,1
+EQ036,대기질,MQ,2024년 PM2.5 연평균이 가장 높은 시도의 월별 추세는?,⊙(τ ∘ γ_max ∘ α),mq,approx,[-0.8707817979393964],µg/m³/월,computed,0,0
+EQ037,대기질,MQ,PM10 월평균이 연간 환경기준값을 넘은 달이 가장 많았던 시도와 그 개월 수는?,⊙(γ_max ∘ Σκ_month),mq,exact,[2.0],시도 / 개월,computed,0,0
+EQ038,대기질,MQ,2024년 월평균 기온이 가장 낮았던 달의 전국 PM2.5 평균은 연평균 대비 몇 % 높은가?,⊙(γ ∘ α_join(ASOS.기온)),mq,approx,[37.951098929082484],%,computed,0,0
+EQ039,대기질,MQ,벤젠 연평균 상위 3개 시도에서 PM2.5도 전국 평균을 웃도는가?,"⊙(γ_top3(Benzene) → γ(PM2.5, 전국평균))",mq,exact,[2.0],여부×3,computed,0,0
+EQ040,대기질,MQ,산성강하물 pH가 가장 낮았던 달의 SO2 전국 평균은?,⊙(α(SO2; month=γ_min(pH))),mq,exact,[0.0027378670788253475],ppm,computed,0,0
+EQ041,수질,SS,전국 공공하수처리시설의 총 시설용량은?,α_sum(시설용량),sum,exact,[27196754.0],㎥/일,computed,1,1
+EQ042,수질,SS,전국 공공하수처리시설의 수는 몇 개인가?,count(facility),count,exact,[3761.0],개소,computed,1,1
+EQ043,수질,SS,시설당 평균 일일 유입하수량은?,α_mean(유입하수량),mean,exact,[4865.7117923472815],㎥/일,computed,1,1
+EQ044,수질,SS,방류수 BOD 농도의 전국 평균은?,α(BOD),mean,exact,[3.4402998433654064],mg/L,computed,1,1
+EQ045,수질,SS,경기도 소재 하수처리시설의 수와 총 시설용량은?,count + α_sum,sum,exact,[7826847.0],개소 / ㎥/일,computed,1,1
+EQ046,수질,SS,전국 방류수 T-N의 평균과 최댓값은?,"α_mean, α_max(T-N)",mean,exact,[9.346686059521145],mg/L,computed,1,1
+EQ047,수질,SS,시설용량 상위 10개 시설의 용량 합계는?,α_sum(top10(시설용량)),topk_sum,exact,[9114000.0],㎥/일,computed,1,1
+EQ048,수질,SS,우리나라 하수처리장이 하루에 처리하는 물이 다 합쳐서 얼마나 돼?,α_sum(유입하수량),sum,exact,[21744866.0],㎥/일,computed,0,1
+EQ049,수질,SS,처리장 방류수에 인이 평균 얼마나 남아 있어?,α(T-P),mean,exact,[0.8582597896621168],mg/L,computed,0,1
+EQ050,수질,SS,제일 큰 하수처리장 용량이 어느 정도야?,α_max(시설용량),max,exact,[1630000.0],㎥/일,computed,1,1
+EQ051,수질,CA,시도별 하수처리시설 수를 비교하면 가장 많은 시도는?,γ_rank(count by 시도),count_argmax,exact,[438.0],시도 / 개소,computed,1,1
+EQ052,수질,CA,서울과 부산의 총 시설용량을 비교하면?,"γ(α_sum;서울, α_sum;부산)",group_compare,exact,"[4120000.0, 1915790.0]",㎥/일,computed,1,1
+EQ053,수질,CA,방류수 BOD 평균 상위 5개 시도는?,γ_rank_top5(α(BOD)),sido_topk,approx,"[9.22121212121212, 5.433333333333334, 4.973208722741433, 4.290322580645161, 3.4782511210762332]",목록,computed,1,1
+EQ054,수질,CA,특별·광역시와 도 지역 중 시설당 평균 용량이 큰 쪽은?,"γ(α_mean;그룹A, 그룹B)",,exact,,,pending,0,0
+EQ055,수질,CA,유입 대비 방류량 비율이 가장 높은 시도는?,γ_rank(α(방류/유입)),ratio_argmax,exact,[0.9753454670419325],시도 / 비율,computed,1,1
+EQ056,수질,CA,방류수 COD 평균이 전국 평균보다 높은 시도는 몇 개?,count(γ(α;sido > α;전국)),,exact,,,pending,0,0
+EQ057,수질,CA,시설용량 중앙값 기준 상·하위 그룹의 방류 BOD 평균을 비교하면?,"γ(α(BOD;상위), α(BOD;하위))",group_compare,exact,"[3.2111795507234793, 3.725790273556231]",mg/L,computed,0,1
+EQ058,수질,CA,처리인구당 시설용량이 가장 여유 있는 시도와 가장 빠듯한 시도는?,γ_rank(α(용량/처리인구)),,exact,,,pending,0,0
+EQ059,수질,CA,T-N과 T-P 모두 상위 25%에 드는 시설이 많은 시도 순위는?,γ_rank(count(Q4(T-N)∩Q4(T-P))),,approx,,,pending,0,0
+EQ060,수질,CA,가동률(유입/용량)이 90%를 넘는 시설 비중을 시도별로 비교하면 최고는?,γ_rank(rate(유입/용량>0.9)),,approx,,,pending,0,0
+EQ061,수질,SE,방류수 BOD가 방류수수질기준을 초과한 시설 수는?,"Σκ(BOD_i, Θ_i)",,exact,,,pending,0,0
+EQ062,수질,SE,서울 소재 시설의 방류수 T-P 기준 적합률은?,κ_rate(T-P ≤ Θ),,approx,,,pending,0,0
+EQ063,수질,SE,BOD·COD·SS·T-N·T-P 중 기준 초과 시설이 가장 많은 항목은?,γ_max(Σκ by item),,exact,,,pending,0,0
+EQ064,수질,SE,소규모 시설(용량 500㎥/일 미만)의 기준 적용 구분에 따른 초과율은?,"κ_rate(소규모, Θ_소규모)",,approx,,,pending,0,0
+EQ065,수질,SE,방류수 SS의 기준 대비 여유(기준−실측)가 평균적으로 가장 작은 시도는?,γ_min(α(Θ−SS)),,exact,,,pending,0,0
+EQ066,수질,SE,부산 시설들의 방류수 T-N은 기준에 적합한가?,"κ(T-N, Θ) 요약",,approx,,,pending,0,0
+EQ067,수질,SE,지역등급별 기준 차등을 반영한 전국 종합 적합률은?,"κ_rate(all items, Θ_grade)",,approx,,,pending,0,0
+EQ068,수질,SE,기준 초과 시설의 평균 초과 배수는?,α_mean(value/Θ | 초과),,approx,,,pending,0,0
+EQ069,수질,SE,기준의 80% 이상(경계 근접) 시설 비중이 가장 높은 시도는?,γ_rank(rate(0.8Θ ≤ v < Θ)),,approx,,,pending,0,0
+EQ070,수질,SE,전국 방류수 COD 평균은 기준 대비 몇 % 수준인가?,"κ_ratio(α(COD), Θ대표)",,approx,,,pending,0,0
+EQ071,수질,RA,시설용량과 일일 유입하수량의 상관계수는?,"τ_corr(용량, 유입)",corr,approx,[0.9911328096255814],r,computed,1,1
+EQ072,수질,RA,가동률(유입/용량)과 방류수 BOD 간 상관은?,"τ_corr(가동률, BOD)",corr,approx,[0.05561015008803359],r,computed,0,1
+EQ073,수질,RA,처리인구와 시설용량의 회귀 기울기는?,τ_reg(용량 ~ 처리인구),,approx,,,pending,0,0
+EQ074,수질,RA,방류수 T-N과 T-P 농도의 상관 방향은 양(+)인가?,"sign(τ_corr(T-N, T-P))",corr,dir,[0.3660523282508586],부호,computed,1,1
+EQ075,수질,RA,유입하수량과 방류량 회귀의 결정계수(R²)는?,τ_reg R²,r2,approx,[0.997174436645351],R²,computed,1,1
+EQ076,수질,MQ,시설용량 합계가 가장 큰 시도의 방류수 BOD 평균은 전국 평균 대비 어떤가?,⊙(γ ∘ α ∘ γ_max),mq,exact,[2.560064935064935],mg/L,computed,0,0
+EQ077,수질,MQ,산업용 전력사용량 상위 10개 시군구의 하수처리 시설용량 합계는 전국의 몇 %인가?,⊙(γ_top10(Power) → α_sum(WWTP)/전국),mq,approx,[6.98261638135198],%,computed,0,0
+EQ078,수질,MQ,방류수 T-P 기준 초과 시설이 있는 시도들의 시설 수 합계는?,⊙(κ → group → α_sum),,exact,,,pending,0,0
+EQ079,수질,MQ,처리인구당 용량 하위 5개 시도의 기준 초과율은 전국 대비 높은가?,⊙(γ_bottom5 → κ_rate → γ),,dir,,,pending,0,0
+EQ080,수질,MQ,가동률 상위 10%와 하위 10% 시설의 방류 BOD 평균 차이는?,"⊙(quantile split → γ(α,α))",mq,approx,[0.4985593971631208],mg/L,computed,0,0
+EQ081,에너지,SS,2024년 전국 전력사용량 총합은?,α_sum(kWh),sum,exact,[549820664828.0],kWh,computed,1,1
+EQ082,에너지,SS,2024년 서울 주택용 전력사용량 합계는?,α_sum(주택용;서울),sum,exact,[15720199871.0],kWh,computed,1,1
+EQ083,에너지,SS,2024년 시군구당 평균 연간 전력사용량은?,α_mean(sum by 시군구),sigungu_sum_mean,exact,[2400963601.8689957],kWh,computed,1,1
+EQ084,에너지,SS,2024년 산업용 전력의 전국 월평균 사용량은?,α_mean(α_month(산업용)),monthly_sum_mean,exact,[23851015688.583332],kWh/월,computed,1,1
+EQ085,에너지,SS,2024년 부산의 용도별 전력사용량 합계는?,α_sum by 용도,usage_sums,approx,"[5595353383.0, 7323707196.0, 519218844.0, 7979909213.0, 113435110.0, 153085336.0, 166590900.0]",kWh(용도별),computed,0,1
+EQ086,에너지,SS,2024년 전국 사용량에서 주택용 대 산업용의 비중은?,"ratio(α_sum(주택), α_sum(산업), α_sum(전체))",ratio_multi,approx,"[0.15821371216778976, 0.5205555312340535]",%,computed,0,1
+EQ087,에너지,SS,2024년 월별 전국 사용량이 최대였던 달과 그 값은?,γ_max(α_month),monthly_sum_argmax,exact,[52419906800.0],월 / kWh,computed,1,1
+EQ088,에너지,SS,작년에 우리나라에서 집에서 쓴 전기가 다 합쳐 얼마야?,α_sum(주택용),sum,exact,[86989168409.0],kWh,computed,1,1
+EQ089,에너지,SS,공장 돌리는 데 쓴 전기가 제일 많았던 달은 언제야?,γ_max(α_month(산업용)),monthly_sum_argmax,exact,[25066985245.0],월,computed,1,1
+EQ090,에너지,SS,농사용 전기는 한 해 동안 얼마나 쓰였어?,α_sum(농사용),sum,exact,[21088217699.0],kWh,computed,1,1
+EQ091,에너지,CA,2024년 연간 전력사용량 상위 5개 시군구는?,γ_rank_top5(α_sum by 시군구),sigungu_topk,approx,"[21774045689.0, 21367043658.0, 15282219238.0, 14993128295.0, 13183770800.0]",목록,computed,1,1
+EQ092,에너지,CA,서울 전체와 경기 전체의 연간 사용량을 비교하면?,"γ(α_sum;서울, α_sum;경기)",group_compare,exact,"[50351994210.0, 143301641199.0]",kWh,computed,1,1
+EQ093,에너지,CA,주택용 사용량이 가장 많은 시군구는?,γ_max(α_sum(주택용) by 시군구),sigungu_argmax,exact,[2087615340.0],시군구,computed,1,1
+EQ094,에너지,CA,대구와 광주의 산업용 연간 사용량을 비교하면?,"γ(α_sum;대구, α_sum;광주)",group_compare,exact,"[6668564470.0, 3115081156.0]",kWh,computed,1,1
+EQ095,에너지,CA,여름(7~8월)과 겨울(1~2월) 중 전국 사용량이 더 많은 계절은?,"γ(α;여름, α;겨울)",group_compare,exact,"[99516013670.0, 96327835376.0]",계절 / kWh,computed,1,1
+EQ096,에너지,CA,산업용 비중이 가장 높은 시군구와 가장 낮은 시군구는?,γ_max·min(산업용/전체),ratio_maxmin,exact,"[0.9215978163766263, 0.01641064425746032]",시군구 2개,computed,0,1
+EQ097,에너지,CA,수도권과 비수도권의 시군구당 평균 사용량을 비교하면?,"γ(α_mean;수도권, 비수도권)",group_compare,exact,"[3327545908.318182, 2025783036.0674846]",kWh,computed,1,1
+EQ098,에너지,CA,교육용 사용량의 월별 편차(최대−최소)가 가장 큰 시군구는?,γ_max(range(α_month(교육용))),sigungu_range_max,exact,[11134481.0],시군구,computed,1,1
+EQ099,에너지,CA,주택용 월별 패턴에서 여름 피크(7~8월 최대)가 겨울 피크(1~2월 최대)를 넘는 시군구는 몇 개?,count(γ(peak여름>peak겨울)),peak_count,exact,[224.0],개,computed,0,1
+EQ100,에너지,CA,용도별 전국 합계 순위에서 상위 2개 용도와 그 격차는?,γ_rank + diff,rank_diff,exact,"[286212188263.0, 134806918192.0]",용도 / kWh,computed,0,1
+EQ101,에너지,SE,2024년 서울 전력사용량을 국가 전력배출계수로 환산한 온실가스 간접배출량은?,"κ(α_sum(서울), Θ_계수)→ℝ",,approx,,,pending,0,0
+EQ102,에너지,SE,2024년 전국 전력사용량의 TOE 환산값은?,"κ(α_sum(전국), Θ_TOE)",,approx,,,pending,0,0
+EQ103,에너지,SE,부산 사용량의 배출량 환산값은 서울 환산값의 몇 %인가?,κ→γ_ratio,se_ratio,approx,[43.39708947944765],%,computed,0,0
+EQ104,에너지,SE,경기 지역 산업용 사용량의 TOE 환산값은?,"κ(α_sum(산업;경기), Θ_TOE)",,approx,,,pending,0,0
+EQ105,에너지,SE,배출계수 환산 시 간접배출량 상위 5개 시군구는?,γ_rank_top5(κ(α_sum by 시군구)),sigungu_topk,approx,"[21774045689.0, 21367043658.0, 15282219238.0, 14993128295.0, 13183770800.0]",목록,computed,0,0
+EQ106,에너지,SE,주택용만 환산했을 때 배출량이 가장 큰 시군구는?,γ_max(κ(α_sum(주택) by 시군구)),sigungu_argmax,exact,[2087615340.0],시군구,computed,0,0
+EQ107,에너지,SE,산업용 사용량의 TOE 환산값이 가장 큰 시군구와 그 값은?,γ_max(κ(α_sum(산업))),,approx,,,pending,0,0
+EQ108,에너지,SE,교육용 연간 사용량의 배출량 환산값은 전국 총 환산값의 몇 %인가?,κ→ratio,se_ratio,approx,[1.7155981219714302],%,computed,0,0
+EQ109,에너지,SE,발전단과 소비단 TOE 계수를 각각 적용했을 때 전국 환산값의 격차는?,κ(Θ1) − κ(Θ2),,approx,,,pending,0,0
+EQ110,에너지,SE,한전 공급약관상 농사용 정의에 해당하는 용도의 사용 비중이 10%를 넘는 시군구 수는?,κ(정의 매핑) → count(비중>0.1),se_count,exact,[76.0],개,computed,0,0
+EQ111,에너지,RA,2024년 전국 월별 사용량의 추세 기울기는?,τ_slope(α_month),trend_slope,approx,[-77596189.46853147],kWh/월,computed,1,1
+EQ112,에너지,RA,주택용과 일반용의 월별 사용량 상관계수는?,"τ_corr(주택, 일반)",corr,approx,[0.8797150284721953],r,computed,1,1
+EQ113,에너지,RA,산업용 월별 사용량의 연중 추세는 증가 방향인가?,sign(τ_slope(산업용)),trend_slope,dir,[-52825572.53496504],부호,computed,1,1
+EQ114,에너지,RA,월별 전국 사용량의 계절 진폭(여름·겨울 평균 최대차)을 전체 표준편차로 나눈 비율은?,τ_seasonal_ratio,,approx,,,pending,0,0
+EQ115,에너지,RA,시군구별 주택용 월별 추세 기울기 중 양(+)인 시군구의 비율은?,rate(sign(τ_slope)>0 by 시군구),ratio,approx,[0.8296943231441049],%,computed,0,1
+EQ116,에너지,MQ,연간 사용량이 가장 큰 시군구의 월별 추세는?,⊙(τ ∘ γ_max ∘ α),mq,approx,[13096939.066433566],kWh/월,computed,0,0
+EQ117,에너지,MQ,월평균 기온과 전국 주택용 월별 사용량의 상관은?,⊙(τ_corr ∘ join(ASOS)),mq,approx,[0.5222041788879195],r,computed,0,0
+EQ118,에너지,MQ,산업용 상위 10개 시군구의 사용량 합은 전국 산업용의 몇 %인가?,⊙(γ_top10 → α_sum/전국),mq,approx,[40.41008010906981],%,computed,0,0
+EQ119,에너지,MQ,월평균 기온 최고 월의 주택용 사용량은 연중 최저 사용 월 대비 몇 배인가?,⊙(γ ∘ join(ASOS) ∘ α_month),mq,approx,[1.7591585600913178],배,computed,0,0
+EQ120,에너지,MQ,배출량 환산 상위 3개 시군구의 용도별 구성비는?,⊙(κ → γ_top3 → α_ratio by 용도),,approx,,,pending,0,0

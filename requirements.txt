@@ -1,0 +1,10 @@
+# scripts/summarize_results.py 는 표준 라이브러리만 쓴다.
+# 아래는 phd_experiment/ 의 코드를 실행할 때 필요하다.
+# 주 실험 실행 당시의 패키지 버전은 기록되어 있지 않아 버전을 고정하지 않았다.
+pandas
+numpy
+pyarrow
+scipy
+openpyxl
+ollama
+openai

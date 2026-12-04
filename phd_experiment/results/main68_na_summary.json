@@ -1,0 +1,63 @@
+{
+ "generated_at": "2026-07-20T02:31:28.145964+00:00",
+ "definition": "NA = final-response numbers vs GT report_values, one-to-one, abs eps=0.01, all-values pass",
+ "source": "supported_checkpoint.jsonl (1,020 stored responses, no re-run)",
+ "frozen_csv_sha256_16": "3f6b2ceecb9e2446",
+ "conditions": {
+  "VEA_full": {
+   "na_pass": 204,
+   "n": 204,
+   "na_rate": 100.0,
+   "wilson95": [
+    98.2,
+    100
+   ],
+   "npr_pass": 204,
+   "npr_rate": 100.0
+  },
+  "VEA_without_verifier": {
+   "na_pass": 162,
+   "n": 204,
+   "na_rate": 79.4,
+   "wilson95": [
+    73.3,
+    84.4
+   ],
+   "npr_pass": 162,
+   "npr_rate": 79.4
+  },
+  "Previous_rule_system": {
+   "na_pass": 30,
+   "n": 204,
+   "na_rate": 14.7,
+   "wilson95": [
+    10.5,
+    20.2
+   ],
+   "npr_pass": 30,
+   "npr_rate": 14.7
+  },
+  "End_to_end_LLM": {
+   "na_pass": 16,
+   "n": 204,
+   "na_rate": 7.8,
+   "wilson95": [
+    4.9,
+    12.4
+   ],
+   "npr_pass": 19,
+   "npr_rate": 9.3
+  },
+  "VEA_compute_by_LLM": {
+   "na_pass": 12,
+   "n": 204,
+   "na_rate": 5.9,
+   "wilson95": [
+    3.4,
+    10.0
+   ],
+   "npr_pass": 12,
+   "npr_rate": 5.9
+  }
+ }
+}
